@@ -6,6 +6,7 @@
     "dev": "next dev",
     "dev:cf": "opennextjs-cloudflare build && wrangler dev",
     "build": "next build",
+    "buildtime:secret-check": "node ./scripts/print-buildtime-env.mjs",
     "start": "next start",
     "lint": "eslint",
     "db:setup": "wrangler d1 migrations apply DB --local",
